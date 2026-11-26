@@ -1,0 +1,41 @@
+# Python environments & bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Raw scraped KSDMA PDFs & local scraper caches
+data/pdfs/
+data/cache/
+*.pdf
+
+# Temporary / intermediate data & model artifacts
+*.tmp
+*.bak
+*.log
+*.pkl
+*.joblib
+
+# Environment variables & secrets
+.env
+.env.*
+
+# IDEs & Editors (VS Code / Cursor / KDE Kate)
+.vscode/
+.cursor/
+.idea/
+*.swp
+*.swo
+*~
+
+# Linux / KDE Desktop metadata
+.directory
+.Trash-*
